@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@700&display=swap');
+
+.lyric-text {
+    font-family: 'Outfit', sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    background: linear-gradient(to bottom, #ffffff 0%, #e0e0e0 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    /* Fallback for shadow with background-clip */
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.8));
+
+    /* Animation */
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

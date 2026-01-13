@@ -1,0 +1,5 @@
+{
+  "name": "LRC Studio AI",
+  "description": "AI-assisted LRC lyric file creator and synchronizer. Upload audio, auto-transcribe with Gemini, and precisely sync lyrics to music.",
+  "requestFramePermissions": []
+}
